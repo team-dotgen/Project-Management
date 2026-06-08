@@ -1,5 +1,5 @@
 {
-  "name": "pulse",
+  "name": "DPM",
   "version": "0.1.0",
   "private": true,
   "scripts": {
@@ -7,6 +7,9 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint"
+    "predeploy": "npm run build"
+     "deploy": "gh-pages -d dist"
+    
   },
   "dependencies": {
     "@radix-ui/react-dialog": "^1.1.16",
